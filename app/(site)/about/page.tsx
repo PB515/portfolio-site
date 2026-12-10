@@ -42,10 +42,10 @@ const JOURNEY: { when: string; text: string }[] = [
   },
   {
     when: "2025 – 2026",
-    text: "Worked as a Junior Developer at Rapid Solutions, building client websites, setting up AI automation and running SEO. It taught me to turn real client needs into things that work.",
+    text: "Worked as an Associate Business Analyst at Rapid Solutions, analysing client data, setting up AI automation and running SEO. It taught me to turn real client needs into things that work.",
   },
   {
-    when: "August 2026",
+    when: "June 2026",
     text: "Started my MBA in Infrastructure Management at Adani University. In my first semester I built Solar Sahay, a rooftop solar calculator, as part of a Design Thinking group project.",
   },
   {
@@ -223,7 +223,7 @@ export default async function AboutPage() {
         <ul className="space-y-6 text-base">
           <li>
             <div className="flex flex-wrap items-baseline justify-between gap-x-3">
-              <p className="font-medium text-foreground">Junior Developer</p>
+              <p className="font-medium text-foreground">Associate Business Analyst</p>
               <p className="text-sm text-muted">Jun 2025 – Jun 2026</p>
             </div>
             <p className="text-muted">
@@ -235,15 +235,16 @@ export default async function AboutPage() {
               >
                 Rapid Solutions
               </a>{" "}
-              · Web Development, AI Automation &amp; Digital Marketing
+              · Business Analytics, AI Automation &amp; Digital Marketing
             </p>
             <p className="mt-2 text-base">
-              Built and shipped client websites, set up AI and automation
-              workflows, and ran SEO. Mostly it meant turning real client
-              requirements into things that actually worked.
+              Analysed traffic and operational data across 3 client accounts,
+              automated repetitive client workflows with AI (saving 3.2 hours a
+              week), and led SEO and analytics tracking. Mostly it meant turning
+              real client requirements into things that actually worked.
             </p>
             <ul className="mt-3 flex flex-wrap gap-2">
-              {["Web Development", "AI Automation", "SEO"].map((s) => (
+              {["Data Analysis", "AI Automation", "SEO"].map((s) => (
                 <li
                   key={s}
                   className="cursor-default rounded-full border border-border px-3 py-1 text-sm text-foreground transition-colors hover:border-border-hover hover:text-primary"
