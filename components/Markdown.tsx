@@ -4,6 +4,9 @@ import rehypeHighlight from "rehype-highlight";
 import { CodeBlock } from "./CodeBlock";
 import { SunsetChart } from "./SunsetChart";
 import { videoEmbedUrl } from "@/lib/video";
+import { Children, isValidElement } from "react";
+
+const SUNSET_SRC = "/images/mundra/sunset-chart.png";
 
 // Renders Markdown (with GFM: tables, lists, links) using theme tokens.
 // Safe by default: react-markdown does not render raw HTML unless explicitly enabled.
@@ -17,14 +20,25 @@ const components: Components = {
     const only =
       node?.children && node.children.length === 1 ? node.children[0] : null;
     // The Mundra sunset chart image is upgraded to the live, interactive chart.
-    // The PNG stays in /public for link previews and as the source image.
-    if (
-      only?.type === "element" &&
-      only.tagName === "img" &&
-      typeof only.properties?.src === "string" &&
-      only.properties.src.endsWith("/images/mundra/sunset-chart.png")
-    ) {
-      return <SunsetChart />;
+    // The image shares a paragraph with its caption, so swap the image and keep
+    // the rest as the caption. The PNG stays in /public as the source image.
+    const kids = Children.toArray(children);
+    const chartAt = kids.findIndex(
+      (k) =>
+        isValidElement<{ src?: unknown }>(k) &&
+        typeof k.props.src === "string" &&
+        k.props.src.endsWith(SUNSET_SRC),
+    );
+    if (chartAt !== -1) {
+      const caption = kids.filter((_, i) => i !== chartAt);
+      return (
+        <div>
+          <SunsetChart />
+          {caption.some((k) => typeof k !== "string" || k.trim()) && (
+            <p className="text-muted">{caption}</p>
+          )}
+        </div>
+      );
     }
     let url: string | null = null;
     if (only) {
