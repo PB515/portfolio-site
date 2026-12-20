@@ -2,6 +2,7 @@ import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeHighlight from "rehype-highlight";
 import { CodeBlock } from "./CodeBlock";
+import { SunsetChart } from "./SunsetChart";
 import { videoEmbedUrl } from "@/lib/video";
 
 // Renders Markdown (with GFM: tables, lists, links) using theme tokens.
@@ -15,6 +16,16 @@ const components: Components = {
     // If the paragraph is just a single YouTube/Vimeo link/URL, embed it.
     const only =
       node?.children && node.children.length === 1 ? node.children[0] : null;
+    // The Mundra sunset chart image is upgraded to the live, interactive chart.
+    // The PNG stays in /public for link previews and as the source image.
+    if (
+      only?.type === "element" &&
+      only.tagName === "img" &&
+      typeof only.properties?.src === "string" &&
+      only.properties.src.endsWith("/images/mundra/sunset-chart.png")
+    ) {
+      return <SunsetChart />;
+    }
     let url: string | null = null;
     if (only) {
       if (only.type === "element" && only.tagName === "a" && typeof only.properties?.href === "string") {
