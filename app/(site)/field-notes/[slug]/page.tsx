@@ -113,7 +113,11 @@ export default async function FieldNotePage({
       )}
 
       <article className="mt-10">
-        <Markdown>{n.body}</Markdown>
+        <Markdown>
+          {process.env.VERCEL_ENV === "preview"
+            ? n.body.replace("## Sources", "## Watch the Video\n\n![Mundra: energy arrives by sea and leaves by wire](/videos/mundra-by-sea-and-wire.mp4)\n*The 8-minute video version of this note. Research and script: Purven Bhavsar.*\n\n## Sources")
+            : n.body}
+        </Markdown>
       </article>
 
       <FeaturedStrip heading="More field notes" items={more} basePath="/field-notes" />
