@@ -89,10 +89,27 @@ const components: Components = {
     );
   },
   hr: () => <hr className="border-border" />,
-  img: ({ node, ...p }) => (
+  img: ({ node, ...p }) => {
+    // ![title](/videos/name.mp4) becomes a player; the poster is /videos/name.jpg.
+    // Captions are burned into the film. preload="none": nothing downloads until play.
+    if (typeof p.src === "string" && p.src.endsWith(".mp4")) {
+      return (
+        <video
+          controls
+          playsInline
+          preload="none"
+          poster={p.src.replace(/\.mp4$/, ".jpg")}
+          aria-label={p.alt}
+          className="my-4 block aspect-video w-full rounded-lg border border-border bg-surface-solid"
+        >
+          <source src={p.src} type="video/mp4" />
+          <a href={p.src}>{p.alt || "Watch the video"}</a>
+        </video>
+      );
+    }
     // eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text
-    <img className="my-4 rounded-lg border border-border" {...p} />
-  ),
+    return <img className="my-4 rounded-lg border border-border" {...p} />;
+  },
 };
 
 export function Markdown({ children }: { children: string }) {
