@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { PerspectiveToggle } from "./PerspectiveToggle";
 
-// Mobile hamburger menu (md:hidden). Desktop nav lives in SiteHeader.
+// Mobile hamburger menu (lg:hidden). Desktop nav lives in SiteHeader.
 export function MobileNav({
   items,
 }: {
@@ -13,7 +13,7 @@ export function MobileNav({
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       <button
         type="button"
         aria-expanded={open}
