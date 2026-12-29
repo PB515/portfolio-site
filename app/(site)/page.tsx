@@ -15,7 +15,7 @@ const PERSON = {
   name: "Purven Bhavsar",
   url: "https://portfolio-site-psi-ruddy.vercel.app",
   description:
-    "Engineer and MBA student, learning how India makes, moves and predicts its power.",
+    "Engineer and MBA student, learning how India builds, runs and powers its infrastructure.",
   knowsAbout: [
     "AI Automation",
     "Workflow Automation",
@@ -24,6 +24,8 @@ const PERSON = {
     "Systems Thinking",
     "Infrastructure Management",
     "Energy Sector",
+    "Ports and Logistics",
+    "Commercial Real Estate",
   ],
   sameAs: [
     "https://github.com/PB515",
@@ -107,12 +109,12 @@ export default async function HomePage() {
           </Reveal>
           <Reveal as="h1" delay={90} className="mt-5 text-4xl font-semibold leading-[1.1] tracking-tight sm:text-5xl">
             Engineer and MBA student, learning how India{" "}
-            <span className="text-primary">makes, moves and predicts its power.</span>
+            <span className="text-primary">builds, runs and powers its infrastructure.</span>
           </Reveal>
           <Reveal as="p" delay={180} className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
             Before my MBA I spent a year as a developer, building software for
-            real businesses. Now I&apos;m most curious about nuclear power,
-            energy storage, and how electricity demand is forecast.
+            real businesses. Now I&apos;m studying how ports, power and property
+            work, and energy is the part that pulls me in most.
           </Reveal>
           <Reveal delay={270} className="mt-9 flex flex-wrap gap-3">
             <Link

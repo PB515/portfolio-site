@@ -19,25 +19,25 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   // Template keeps "Purven Bhavsar" appearing once per page (doc 11 launch gate).
   title: {
-    default: "Purven Bhavsar · Power, Systems, Data",
+    default: "Purven Bhavsar · Infrastructure, Energy, Data",
     template: "%s · Purven Bhavsar",
   },
   description:
-    "Engineer and MBA student, learning how India makes, moves and predicts its power.",
+    "Engineer and MBA student, learning how India builds, runs and powers its infrastructure.",
   openGraph: {
     type: "website",
     siteName: "Purven Bhavsar",
     url: SITE_URL,
-    title: "Purven Bhavsar · Power, Systems, Data",
+    title: "Purven Bhavsar · Infrastructure, Energy, Data",
     description:
-      "Engineer and MBA student, learning how India makes, moves and predicts its power.",
+      "Engineer and MBA student, learning how India builds, runs and powers its infrastructure.",
     images: ["/og/og-default.png"], // add public/og/og-default.png (1200×630)
   },
   twitter: {
     card: "summary_large_image",
     title: "Purven Bhavsar",
     description:
-      "Engineer and MBA student, learning how India makes, moves and predicts its power.",
+      "Engineer and MBA student, learning how India builds, runs and powers its infrastructure.",
     images: ["/og/og-default.png"],
   },
 };

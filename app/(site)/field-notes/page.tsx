@@ -7,7 +7,7 @@ import { createPublicClient, publicAsset } from "@/lib/supabase/public";
 export const metadata = {
   title: "Field Notes",
   description:
-    "Purven Bhavsar's views on what's happening in energy: geopolitics, technology and company results.",
+    "Purven Bhavsar's views on what's happening in infrastructure and energy: geopolitics, technology and company results.",
 };
 
 type Note = {
@@ -78,7 +78,7 @@ export default async function FieldNotesPage({
         Notes on what I&apos;m learning
       </Reveal>
       <Reveal as="p" delay={160} className="mt-4 max-w-xl text-lg leading-relaxed text-muted">
-        My views on what&apos;s happening in energy: geopolitics, technology
+        My views on what&apos;s happening in infrastructure and energy: geopolitics, technology
         and company results.
       </Reveal>
 

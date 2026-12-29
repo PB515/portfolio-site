@@ -7,7 +7,7 @@ import { createPublicClient, publicAsset } from "@/lib/supabase/public";
 export const metadata = {
   title: "Portfolio",
   description:
-    "Tools Purven Bhavsar has built for real people, and what he's building in energy.",
+    "Tools Purven Bhavsar has built for real people, and what he's building in infrastructure and energy.",
 };
 
 type Project = {
@@ -80,7 +80,7 @@ export default async function PortfolioPage({
       </Reveal>
       <Reveal as="p" delay={160} className="mt-4 max-w-xl text-lg leading-relaxed text-muted">
         Tools I&apos;ve built for real people, and what I&apos;m building in
-        energy.
+        infrastructure and energy.
       </Reveal>
 
       {categories.length > 0 && (

@@ -23,8 +23,8 @@ export function Logo() {
         <span className="whitespace-nowrap text-base font-semibold tracking-tight text-foreground">
           Purven Bhavsar<span className="text-primary">.</span>
         </span>
-        <span className="mt-1.5 whitespace-nowrap text-[0.6rem] uppercase tracking-[0.28em] text-muted">
-          Power · Systems · Data
+        <span className="mt-1.5 whitespace-nowrap text-[0.6rem] uppercase tracking-[0.16em] text-muted">
+          Infrastructure · Energy · Data
         </span>
       </span>
     </Link>
