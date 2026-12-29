@@ -11,7 +11,7 @@ export const revalidate = 60;
 export const metadata = {
   title: "About",
   description:
-    "Engineer and MBA student at Adani University, learning how India makes, moves and predicts its power.",
+    "Engineer and MBA student at Adani University, learning how India builds, runs and powers its infrastructure.",
 };
 
 const SKILLS_BRING = [
@@ -24,10 +24,10 @@ const SKILLS_BRING = [
 ];
 
 const SKILLS_EXPLORING = [
-  "Nuclear Power",
-  "Energy Storage & Gravity Batteries",
-  "Electricity Demand Forecasting",
-  "Power Transmission",
+  "Ports & Logistics",
+  "Commercial Real Estate",
+  "Power & Energy Storage",
+  "Demand Forecasting",
   "Energy Markets & Policy",
 ];
 
@@ -50,7 +50,7 @@ const JOURNEY: { when: string; text: string }[] = [
   },
   {
     when: "Next",
-    text: "Learning how India makes, moves and predicts its power, starting with an electricity demand forecasting project.",
+    text: "Learning how India builds, runs and powers its infrastructure, starting with an electricity demand forecasting project.",
   },
 ];
 
@@ -101,7 +101,7 @@ export default async function AboutPage() {
             About
           </p>
           <h1 className="mt-4 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
-            Engineer by training, heading into energy.
+            Engineer by training, heading into infrastructure.
           </h1>
         </Reveal>
         <Reveal delay={120} className="mx-auto w-full max-w-[360px]">
@@ -149,8 +149,9 @@ export default async function AboutPage() {
       {/* Skills */}
       <Section eyebrow="Skills" title="What I bring, and what I'm exploring">
         <p className="text-base">
-          My engineering and data skills are what I bring to energy. The energy
-          side I&apos;m learning now, ahead of my energy electives in semester 3.
+          My engineering and data skills are what I bring to infrastructure. The
+          sector side I&apos;m learning now, ahead of my energy electives in
+          semester 3.
         </p>
         <div className="grid gap-6 pt-2 sm:grid-cols-2">
           <div className="relative isolate overflow-hidden rounded-xl border border-border bg-surface p-5">
